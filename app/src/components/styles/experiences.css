@@ -1,0 +1,14 @@
+.experiences{
+    height: 50em;
+    background-color: #1a0029;
+    color: #efefef;
+    padding-left: 10em;
+
+    h2{
+        padding-top: 2em;
+        margin-top: -30px;
+        text-transform: capitalize;
+    }
+}
+
+

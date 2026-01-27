@@ -1,0 +1,11 @@
+.aboutMe{
+    height: 50em;
+    background-color: #160023;
+    color: #efefef;
+    place-content: center;
+    padding-left: 10em;
+}
+
+.aboutMe img{
+    border-radius: 1em;
+}
