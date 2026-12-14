@@ -37,6 +37,12 @@
   color: var(--text);
 }
 
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
 .site-nav {
   display: flex;
   align-items: center;
@@ -52,6 +58,41 @@
 
 .site-nav a:hover {
   color: var(--accent);
+}
+
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 8px;
+  background-color: var(--surface-soft);
+  border: 1px solid var(--border);
+}
+
+.lang-btn {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1;
+  padding: 5px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.lang-btn:hover {
+  color: var(--text);
+}
+
+.lang-btn.active {
+  background-color: var(--surface);
+  color: var(--accent);
+  border-color: var(--accent-border);
+  font-weight: 600;
 }
 
 /* Hero */
@@ -398,7 +439,38 @@
     gap: 8px;
   }
 
+  .header-inner {
+    gap: 10px;
+  }
+
+  .brand {
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+
+  .header-right {
+    gap: 12px;
+  }
+
   .site-nav {
-    gap: 14px;
+    gap: 12px;
+  }
+
+  .site-nav a {
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 440px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .site-nav {
+    gap: 10px;
+  }
+
+  .lang-btn {
+    padding: 4px 6px;
   }
 }
