@@ -151,7 +151,7 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
         id: 'esmarn-site',
         title: 'Site da ESMARN',
         category: 'Web · ESMARN / TJRN',
-        period: 'ESMARN',
+        period: '2025 - 2026',
         description:
           'Desenvolvimento e manutenção do site institucional da Escola da Magistratura do Rio Grande do Norte (ESMARN / TJRN), reunindo cursos, notícias e informações acadêmicas.',
         tags: ['Web', 'Portal Institucional', 'ESMARN'],
